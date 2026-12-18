@@ -4,4 +4,4 @@
 :HL["/avni.png","image"]
 :HL["/numasoft.png","image"]
 :HL["/bnmit.png","image"]
-0:{"buildId":"-J90VBkIQkwx9IuMRNiJW","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"L2hZxjuhQ2jlLdYS5ATgv","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
