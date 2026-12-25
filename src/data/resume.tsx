@@ -116,8 +116,31 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "Evals Side by Side",
+      href: "https://evals.thanush.app",
+      dates: "Dec 2026",
+      active: true,
+      description:
+        "Put the same questions to several language models and see which one does better. It checks text answers, tool calls and multi-step agent runs, shows how sure each score is, and says when a gap between two models could be luck.\n\nIt runs in your browser. You bring your own key for Anthropic, OpenAI, OpenRouter, Groq or Gemini, and the key stays in your tab. Scripted demo models let you try it without one.",
+      technologies: ["TypeScript", "Next.js", "LLM evals", "Tool calling", "Playwright"],
+      links: [
+        {
+          type: "Website",
+          href: "https://evals.thanush.app",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/thanush12200/evals-side-by-side",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/projects/evals.jpg",
+      video: "",
+    },
+    {
       title: "Tanuh: Oral Cancer Screening",
-      href: "https://thanush.app/tanuh-app-guide/",
+      href: "https://samvit.tanuh.ai/ocs-guide",
       dates: "May 2026 - Present, at Samanvay",
       active: true,
       description:
@@ -126,7 +149,7 @@ export const DATA = {
       links: [
         {
           type: "User guide",
-          href: "https://thanush.app/tanuh-app-guide/",
+          href: "https://samvit.tanuh.ai/ocs-guide",
           icon: <Icons.globe className="size-3" />,
         },
       ],
@@ -196,18 +219,6 @@ export const DATA = {
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "",
-      video: "",
-    },
-    {
-      title: "Browser AI demos",
-      href: "",
-      dates: "Oct 2026",
-      active: true,
-      description:
-        "Small apps that run fully in the browser: a helpdesk that answers from a college handbook and shows the source page, attendance from the camera with a blink check against photo spoofing, drowsiness detection from face landmarks, and a PyTorch digit recogniser at 99.23% on MNIST.",
-      technologies: ["JavaScript", "RAG", "MediaPipe", "PyTorch", "ONNX"],
-      links: [],
       image: "",
       video: "",
     },
